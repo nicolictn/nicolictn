@@ -3,8 +3,10 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
 <p align="left"> 
-  Sou desenvolvedora front-end e graduanda em Análise e Desenvolvimento de Sistemas pelo Centro Universitário Senac - Santo Amaro.<br>
-  Atualmente sou estagiária no Santander e busco minha primeira experiência profissional como dev front-end.
+  Sou desenvolvedora de sistemas, com foco em Power Apps, automação de processos e desenvolvimento web, e graduanda em Análise e Desenvolvimento de Sistemas pelo Centro Universitário Senac.<br>
+  No estágio no Santander, desenvolvi de ponta a ponta uma ferramenta em Power Apps, usada por 15 pessoas, que reduziu o tempo das solicitações de até uma semana para 1 a 2 dias.<br>
+  Na graduação, criei projetos web e mobile com Angular, React Native, JavaScript, Node.js, Java e SQL.<br>
+  Atualmente, busco uma vaga júnior como desenvolvedora Power Apps, desenvolvedora web ou analista de sistemas.
 </p>
 
 <p align="left">
